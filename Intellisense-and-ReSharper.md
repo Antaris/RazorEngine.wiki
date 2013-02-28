@@ -14,3 +14,16 @@ Here is an example template file where `MyCustomizedTemplate<T>` derives from Ra
         }
     </ul>
     <h3>Thanks for shopping at BuyMore</h3>
+
+
+The custom class would look something like this:
+
+	public class MyCustomizedTemplate<T> : TemplateBase<T>
+	{
+		public T Model { get; protected set; }
+
+		public MyCustomizedTemplate(T model)
+		{
+			this.Model = model;
+		}
+	}
