@@ -20,10 +20,9 @@ The custom class would look something like this:
 
 	public class MyCustomizedTemplate<T> : TemplateBase<T>
 	{
-		public T Model { get; protected set; }
+		public T Model { get; set; }
 
-		public MyCustomizedTemplate(T model)
+		public MyCustomizedTemplate()
 		{
-			this.Model = model;
 		}
 	}
